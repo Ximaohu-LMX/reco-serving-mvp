@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Conda / env
+.venv/
+venv/
+env/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+
+# Generated data / model / index
+data/*.npy
+models/*.pt
+indexes/*.index
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
